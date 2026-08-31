@@ -1,0 +1,6 @@
+{
+  "name": "Photo Gallery",
+  "description": "A responsive CSS Grid photo gallery featuring smooth hover transitions, a retro-futuristic dot matrix aesthetic, and a sleek full-screen carousel lightbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
